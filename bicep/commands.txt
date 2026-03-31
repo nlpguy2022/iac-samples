@@ -1,0 +1,14 @@
+az account get-access-token --resource https://management.azure.com/
+az account show
+
+curl -X GET \
+  -H "Authorization: Bearer <BEARER>" \
+  -H "Content-Type: application/json" \
+  "https://management.azure.com/subscriptions/<SUBSCRIPTION-ID>/providers/Microsoft.Sql/locations/southeastasia/capabilities?api-version=2023-08-01"
+ > sqldbspec.json
+
+az cognitiveservices account show --resource-group <RESOURCE-GROUP> \
+--name <AI-SERVICE> \
+--query '{"disableLocalAuth":properties.disableLocalAuth}'
+
+Set-AzCognitiveServicesAccount -ResourceGroupName <RESOURCE-GROUP> -Name <AI-SERVICE> -DisableLocalAuth $False

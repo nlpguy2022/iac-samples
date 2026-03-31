@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "project": {
+      "value": "XXX"
+    },
+    "location": {
+      "value": "malaysiawest"
+    },
+    "aiLocation": {
+      "value": "eastus2"
+    },
+    "instanceNumber": {
+      "value": "001"
+    },
+    "environmentType": {
+      "value": "prod"
+    },
+    "dbUserSecretName": {
+      "value": "db-admin-secrets"
+    },
+    "dbPasswordSecretName": {
+      "value": "db-pwd-secrets"
+    }
+  }
+}
